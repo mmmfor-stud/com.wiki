@@ -1,1 +1,1 @@
-Welcome to the - wiki!
+교수님 사랑합니다
